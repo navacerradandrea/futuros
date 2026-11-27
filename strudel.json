@@ -1,0 +1,6 @@
+{
+  "_base": "https://raw.githubusercontent.com/navacerradandrea/futuros/main/",
+  "barco": ["barco/barco_01.mp3", "barco/barco_02.mp3"],
+  "un": ["un/un_01.mp3", "un/un_02.mp3", "un/un_03.mp3", "un/un_04.mp3"],
+  "rota": ["rota/rota_01.mp3"]
+}
